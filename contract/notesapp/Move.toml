@@ -1,0 +1,9 @@
+[package]
+name = "notesapp"
+version = "1.0.0"
+edition = "2024.beta"
+
+[dependencies]
+
+[addresses]
+notesapp = "0x0"
